@@ -17,7 +17,7 @@ const sidebarItems = [
   { icon: watchlater, label: "Watch Later" },
 ];
 
-const SideBar = () => {
+const Sidebar = () => {
   const [activeItem, setActiveItem] = useState("Home");
 
   const handleClick = (label: string) => {
@@ -61,4 +61,4 @@ const SideBar = () => {
   );
 };
 
-export default SideBar;
+export default Sidebar;
