@@ -1,0 +1,167 @@
+.sidebar {
+  padding: 3rem 2rem;
+  box-sizing: border-box;
+  height: 100%;
+  grid-row: 1 / 3;
+  display: grid;
+  align-content: space-between;
+  position: relative;
+  z-index: 100;
+  transition: width 0.3s ease-in-out;
+  isolation: isolate;
+  .wrapper {
+    width: 8rem;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 1) 80%,
+      transparent 100%
+    );
+    z-index: -1;
+    opacity: 0;
+    transform: translateX(-100%);
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out,
+      width 0.3s ease-in-out;
+  }
+
+  .subscriber {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+    width: 18.5rem;
+    height: 4.5rem;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+    color: #fff;
+    opacity: 0;
+    transform: translateX(-100%);
+    transition: width 0.3s ease-in-out, border-radius 0.3s ease-in-out,
+      opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+
+    .subscriberImg {
+      width: 4.5rem;
+      height: 4.5rem;
+      object-fit: cover;
+      border-radius: 50%;
+      transform: translateX(-50%);
+      transition: none;
+    }
+
+    .subscriberName {
+      font-size: 1.8rem;
+      font-weight: 700;
+      opacity: 0;
+      white-space: nowrap;
+      transform: translateX(-50%);
+      transition: opacity 0.3s ease-in-out, left 0.3s ease-in-out,
+        transform 0.3s ease-in-out, font-weight 0.3s ease-in-out;
+    }
+  }
+
+  .listIcon {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 4.5rem;
+
+    .icon {
+      display: flex;
+      align-items: center;
+      position: relative;
+      width: 4.5rem;
+      height: 4.5rem;
+      border-radius: 50%;
+      padding-left: 1.5rem;
+      background-color: transparent;
+      margin-bottom: 20px;
+      cursor: pointer;
+      color: #fff;
+      transition: width 0.3s ease-in-out, border-radius 0.3s ease-in-out,
+        background-color 0.3s ease-in-out;
+      box-sizing: border-box;
+
+      &.active {
+        background-color: #3b486d;
+        .label {
+          font-weight: 700;
+        }
+      }
+
+      .image {
+        width: 1.5rem;
+        height: auto;
+      }
+
+      .label {
+        font-size: 1.5rem;
+        opacity: 0;
+        white-space: nowrap;
+        transition: opacity 0.3s ease-in-out, left 0.3s ease-in-out,
+          transform 0.3s ease-in-out;
+      }
+    }
+  }
+  .additionaMenuItem {
+    font-size: 1.3rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #858688;
+    letter-spacing: 4px;
+    opacity: 0;
+    transform: translateX(-100%);
+    transition: width 0.3s ease-in-out, border-radius 0.3s ease-in-out,
+      opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+
+    & ul {
+      display: grid;
+      row-gap: 0.5rem;
+    }
+  }
+
+  &:hover {
+    overflow: initial;
+    &::before {
+      opacity: 0.8;
+      transform: translateX(0);
+      width: 50vw;
+    }
+
+    .subscriber,
+    .additionaMenuItem {
+      opacity: 1;
+      transform: translateX(0);
+      width: 18.5rem;
+
+      .subscriberImg {
+        left: 1.25rem;
+        transform: translateX(0);
+      }
+
+      .subscriberName {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    .additionaMenuItem {
+      transform: translateX(1.875rem);
+    }
+    .icon {
+      width: 18.5rem;
+      border-radius: 0.8rem;
+
+      .label {
+        opacity: 1;
+        transform: translateX(2.5rem);
+      }
+    }
+  }
+}

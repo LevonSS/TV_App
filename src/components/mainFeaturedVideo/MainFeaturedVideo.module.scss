@@ -1,0 +1,91 @@
+.mainFeaturedVideo {
+  grid-column: main-start / main-end;
+  grid-row: 1 / 2;
+  color: white;
+  display: grid;
+  padding: 2rem;
+  box-sizing: border-box;
+
+  .coverImage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .backgroundVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .details {
+    position: relative;
+    z-index: 1;
+    max-width: 50%;
+    transform: translateY(10%);
+
+    .category {
+      font-size: 1.2rem;
+      color: #ccc;
+      margin-bottom: 0.5rem;
+    }
+
+    .title {
+      font-size: 3rem;
+      margin: 0.5rem 0;
+    }
+
+    .meta {
+      display: flex;
+      gap: 1rem;
+      font-size: 1.5rem;
+      color: #aaa;
+      margin-bottom: 1rem;
+    }
+
+    .description {
+      font-size: 1.5rem;
+      color: #eee;
+      line-height: 1.5;
+      margin-bottom: 1.5rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 1rem;
+
+      .playButton,
+      .moreInfoButton {
+        min-width: 12rem;
+        height: 4rem;
+        padding: 0.8rem 2.5rem;
+        border: none;
+        border-radius: 2.5rem;
+        cursor: pointer;
+        font-size: 1.8rem;
+        font-weight: bold;
+      }
+
+      .playButton {
+        background-color: white;
+        color: black;
+        display: flex;
+        align-items: center;
+      }
+
+      .moreInfoButton {
+        background-image: linear-gradient(
+          to right,
+          rgba(33, 36, 224, 1) 0%,
+          rgba(8, 25, 139, 1) 100%
+        );
+        color: white;
+      }
+    }
+  }
+}

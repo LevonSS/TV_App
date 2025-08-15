@@ -1,0 +1,45 @@
+.trendingNow {
+  grid-column: main-start / main-end;
+  grid-row: 2 / 3;
+  overflow: hidden;
+  padding: 0 1rem;
+  // width: 100%;
+  h2 {
+    color: white;
+    margin-bottom: 1rem;
+  }
+}
+
+.carouselImage {
+  width: 100%;
+  height: 18.75rem;
+  object-fit: cover;
+}
+
+:global(.slick-slide) {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+:global(.slick-slide > div) {
+  width: 100%;
+  height: 100%;
+  padding: 0 0.5rem;
+}
+
+:global(.slick-list) {
+  overflow: initial;
+}
+
+:global(.slick-track) {
+  display: flex !important;
+}
+
+.carouselItem {
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+  &:hover {
+    transform: translateY(-5px) scale(1.02);
+  }
+}
