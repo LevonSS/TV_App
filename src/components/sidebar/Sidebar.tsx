@@ -5,7 +5,7 @@ import movies from "../../../src/assets/icons/movies.png";
 import genres from "../../../src/assets/icons/genres.png";
 import watchlater from "../../../src/assets/icons/watchlater.png";
 import dummyProfile from "../../../src/assets/https_specials-1.png";
-import styles from "./SideBar.module.scss";
+import styles from "./Sidebar.module.scss";
 import { useState } from "react";
 
 const sidebarItems = [
